@@ -6,10 +6,12 @@ import Contact from './components/ContactSection'
 import About from './components/AboutSection'
 import Features from './components/FeaturesSection'
 import ShopSection from './components/ShopSection'
+import BoafoWidgetInitializer from './components/BoafoWidgetInitializer'
 
 const App = () => {
   return (
     <>
+    <BoafoWidgetInitializer />
     <Navbar />
     <HeroSection />
     <About />\
